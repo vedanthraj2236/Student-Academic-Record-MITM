@@ -1,0 +1,8 @@
+{
+  "name": "Remix Student Academic Record Searching System",
+  "description": "Role-based academic record management and instant student search portal with CGPA analytics, attendance tracking, CSV/Excel bulk import, and PDF/Excel report exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
